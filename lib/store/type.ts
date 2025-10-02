@@ -25,4 +25,8 @@ export type DataShape =
   | { kind: 'cross-sectional',
       vars: RandomVariableMeta[] }
 
+export type Calculation =
+  | { kind: 'var-stat', colId: string, stat: VarStat }
 
+export type VarStat =
+  | { kind: 'mean' }
